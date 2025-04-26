@@ -1,0 +1,5 @@
+É importante nos dias de hoje saber usar o o Github, significa estar preparado para o mercado de trabalho. Empresas de todos os tamanhos e setores utilizam a plataforma para manter seus projetos organizados e facilitar o trabalho em equipe. Além disso, muitos processos seletivos pedem que o candidato compartilhe seu perfil no GitHub como forma de demonstrar suas habilidades práticas e portfólio.
+
+Outro ponto importante é a cultura de código aberto (open source), que o GitHub promove. Participar de projetos open source não só ajuda a desenvolver habilidades técnicas, como também proporciona uma oportunidade valiosa de networking e aprendizado com profissionais experientes ao redor do mundo.
+
+Em resumo, dominar o GitHub não é apenas um diferencial competitivo — é, muitas vezes, uma necessidade para quem deseja atuar de forma profissional e atualizada no universo da tecnologia.
